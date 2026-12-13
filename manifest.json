@@ -1,11 +1,11 @@
 ﻿{
-    "version":  "1.0.15-alpha",
+    "version":  "1.0.16-alpha",
     "executable":  "LORA.exe",
-    "notes":  "Frost King Hard 240+ e ajustes na Adventure Garran.",
+    "notes":  "Suporte a Herbalist Workshop na interface e novos sprites.",
     "files":  [
                   {
                       "name":  "LORA.exe",
-                      "url":  "https://github.com/saulosantana68-ctrl/LORA-Launcher/releases/download/v1.0.15-alpha/LORA.exe",
+                      "url":  "https://github.com/saulosantana68-ctrl/LORA-Launcher/releases/download/v1.0.16-alpha/LORA.exe",
                       "sha256":  "f0901a77fb4e06ea47fbb24d271fdf4f24abea2a3d092c66bdf7994c46a78bdf",
                       "size":  19475968,
                       "extract":  false,
@@ -13,25 +13,25 @@
                   },
                   {
                       "name":  "client_core.zip",
-                      "url":  "https://github.com/saulosantana68-ctrl/LORA-Launcher/releases/download/v1.0.15-alpha/client_core.zip",
-                      "sha256":  "583efd7bbece13bf872abbd937883db642e3f96c89d5d69e05f9671d51e17e1c",
+                      "url":  "https://github.com/saulosantana68-ctrl/LORA-Launcher/releases/download/v1.0.16-alpha/client_core.zip",
+                      "sha256":  "7522ab3039c2f19ea8aa7e0fccdef454025e7b1ec8ac21db6faccf02d1b14d9d",
                       "size":  123440,
                       "extract":  true,
                       "target":  ""
                   },
                   {
                       "name":  "client_modules.zip",
-                      "url":  "https://github.com/saulosantana68-ctrl/LORA-Launcher/releases/download/v1.0.15-alpha/client_modules.zip",
-                      "sha256":  "9fd605b5490a659a0427c9a8c2cc14dcfc8766a0c4ee63eb1f7e9f1eda8b6d21",
-                      "size":  52935777,
+                      "url":  "https://github.com/saulosantana68-ctrl/LORA-Launcher/releases/download/v1.0.16-alpha/client_modules.zip",
+                      "sha256":  "6c17da8f8e215fe10e7195e33188b0b368c9fb5f8a9356d6b5e3d68056823dfa",
+                      "size":  52936089,
                       "extract":  true,
                       "target":  ""
                   },
                   {
                       "name":  "client_data.zip",
-                      "url":  "https://github.com/saulosantana68-ctrl/LORA-Launcher/releases/download/v1.0.15-alpha/client_data.zip",
-                      "sha256":  "d68ce297cf281954e54e7bed4c8126c4110ffa07517187578191256f67acf902",
-                      "size":  656898941,
+                      "url":  "https://github.com/saulosantana68-ctrl/LORA-Launcher/releases/download/v1.0.16-alpha/client_data.zip",
+                      "sha256":  "0545ec32938917ed91875261757ab542a0e5727ab64a40563ecd4151c5b144fd",
+                      "size":  656902887,
                       "extract":  true,
                       "target":  ""
                   }
