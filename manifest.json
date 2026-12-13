@@ -1,7 +1,7 @@
 ﻿{
-    "version":  "1.0.4-alpha",
+    "version":  "1.0.5-alpha",
     "executable":  "LORA.exe",
-    "notes":  "Atualizacao do executavel LORA.exe (remocao de slow dos pisos).",
+    "notes":  "Correcao de Stackable nas novas pocoes (Tibia.dat).",
     "files":  [
                   {
                       "name":  "LORA.exe",
@@ -14,7 +14,7 @@
                   {
                       "name":  "client_core.zip",
                       "url":  "https://github.com/saulosantana68-ctrl/LORA-Launcher/releases/download/v1.0.0-alpha/client_core.zip",
-                      "sha256":  "718da20e7449c323a543adb6c3c6b241077625699bdf1de7d176012c1457425c",
+                      "sha256":  "97a73973237008bc80164325da055ba6ae31de3f508ddecceef16b7d2db45669",
                       "size":  123440,
                       "extract":  true,
                       "target":  ""
@@ -22,7 +22,7 @@
                   {
                       "name":  "client_modules.zip",
                       "url":  "https://github.com/saulosantana68-ctrl/LORA-Launcher/releases/download/v1.0.0-alpha/client_modules.zip",
-                      "sha256":  "093611aad6d70cbd38fdc451f2d1c56ac3441f8ef325a40668dfbc97fbae6f2b",
+                      "sha256":  "ef61d0c3f8f501a661ae89235a6fa74dbe222a8e91744f5e353db6a9c5ebfb8a",
                       "size":  52701776,
                       "extract":  true,
                       "target":  ""
@@ -30,8 +30,8 @@
                   {
                       "name":  "client_data.zip",
                       "url":  "https://github.com/saulosantana68-ctrl/LORA-Launcher/releases/download/v1.0.0-alpha/client_data.zip",
-                      "sha256":  "3d910c95b61c80835b182f610a92e39ca87ff8041e842fd3ecdd6cb087aea0d2",
-                      "size":  664732503,
+                      "sha256":  "fd6dd2e59bf1c8eadc5be9488cd291e9c4137f207b878e1a6a5c4ca430489638",
+                      "size":  664743846,
                       "extract":  true,
                       "target":  ""
                   }
