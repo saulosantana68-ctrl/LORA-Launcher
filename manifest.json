@@ -1,12 +1,12 @@
 ﻿{
-    "version":  "1.0.2-alpha",
+    "version":  "1.0.3-alpha",
     "executable":  "LORA.exe",
-    "notes":  "Atualizacao: icones de status na HUD, minimapa sempre atualizado ao entrar e correcoes de gameplay.",
+    "notes":  "Correcao do minimapa completo no launcher.",
     "files":  [
                   {
                       "name":  "LORA.exe",
                       "url":  "https://github.com/saulosantana68-ctrl/LORA-Launcher/releases/download/v1.0.0-alpha/LORA.exe",
-                      "sha256":  "4e4613f2d42706b5d1118db0a89238b54fda9ed98ded0175374e2305cccf80fc",
+                      "sha256":  "a87d247e7882b24e2074cc6402f90682dfcf3896804f79395231f3c5e45ca19c",
                       "size":  19475968,
                       "extract":  false,
                       "target":  "LORA.exe"
@@ -14,7 +14,7 @@
                   {
                       "name":  "client_core.zip",
                       "url":  "https://github.com/saulosantana68-ctrl/LORA-Launcher/releases/download/v1.0.0-alpha/client_core.zip",
-                      "sha256":  "626169aa59c3971b0aafaa810700c4f5d663a5cf6aee4ae61e03a642f822abad",
+                      "sha256":  "718da20e7449c323a543adb6c3c6b241077625699bdf1de7d176012c1457425c",
                       "size":  123440,
                       "extract":  true,
                       "target":  ""
@@ -22,16 +22,16 @@
                   {
                       "name":  "client_modules.zip",
                       "url":  "https://github.com/saulosantana68-ctrl/LORA-Launcher/releases/download/v1.0.0-alpha/client_modules.zip",
-                      "sha256":  "9e58b78817f1171ebb495c89c68e63f9a7f3389b10b82989111cb2bab15fa758",
-                      "size":  54482215,
+                      "sha256":  "093611aad6d70cbd38fdc451f2d1c56ac3441f8ef325a40668dfbc97fbae6f2b",
+                      "size":  52701776,
                       "extract":  true,
                       "target":  ""
                   },
                   {
                       "name":  "client_data.zip",
                       "url":  "https://github.com/saulosantana68-ctrl/LORA-Launcher/releases/download/v1.0.0-alpha/client_data.zip",
-                      "sha256":  "610b03c23438571c5f45decef6bdb4e0e3c9680a1c3c9ea5fc839bd14c83ec26",
-                      "size":  664744944,
+                      "sha256":  "3d910c95b61c80835b182f610a92e39ca87ff8041e842fd3ecdd6cb087aea0d2",
+                      "size":  664732503,
                       "extract":  true,
                       "target":  ""
                   }
