@@ -1,7 +1,7 @@
 ﻿{
-    "version":  "1.0.5-alpha",
+    "version":  "1.0.6-alpha",
     "executable":  "LORA.exe",
-    "notes":  "Correcao de Stackable nas novas pocoes (Tibia.dat).",
+    "notes":  "Novos 9 icones de status 12x12 acima da barra de skills.",
     "files":  [
                   {
                       "name":  "LORA.exe",
@@ -22,8 +22,8 @@
                   {
                       "name":  "client_modules.zip",
                       "url":  "https://github.com/saulosantana68-ctrl/LORA-Launcher/releases/download/v1.0.0-alpha/client_modules.zip",
-                      "sha256":  "ef61d0c3f8f501a661ae89235a6fa74dbe222a8e91744f5e353db6a9c5ebfb8a",
-                      "size":  52701776,
+                      "sha256":  "c1d6885272d995bbbbe6c1efc1cc15e4c9c02964afe4c124aba0b841a8d14f7a",
+                      "size":  52707026,
                       "extract":  true,
                       "target":  ""
                   },
