@@ -1,5 +1,5 @@
 ﻿{
-    "version":  "1.0.0-alpha",
+    "version":  "1.0.1-alpha",
     "executable":  "LORA.exe",
     "notes":  "Primeira versao protegida com Launcher.",
     "files":  [
@@ -22,8 +22,8 @@
                   {
                       "name":  "client_modules.zip",
                       "url":  "https://github.com/saulosantana68-ctrl/LORA-Launcher/releases/download/v1.0.0-alpha/client_modules.zip",
-                      "sha256":  "f6fa916f66072e5bcdedf13af4a1cc68b94d4dd5b0c7f517152347a4f0eadbf0",
-                      "size":  53200680,
+                      "sha256":  "47cbbceb7b1b72289a7f6df4a9b676a15e2f288a0e985c7affa24ddee4dc1c06",
+                      "size":  54488303,
                       "extract":  true,
                       "target":  ""
                   },
@@ -37,4 +37,3 @@
                   }
               ]
 }
-
