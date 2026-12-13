@@ -1,7 +1,7 @@
 ﻿{
-    "version":  "1.0.7-alpha",
+    "version":  "1.0.8-alpha",
     "executable":  "LORA.exe",
-    "notes":  "Garantia de exibicao da HUD superior/inferior ao logar.",
+    "notes":  "Correcao definitiva da exibicao da HUD ao logar.",
     "files":  [
                   {
                       "name":  "LORA.exe",
@@ -22,8 +22,8 @@
                   {
                       "name":  "client_modules.zip",
                       "url":  "https://github.com/saulosantana68-ctrl/LORA-Launcher/releases/download/v1.0.0-alpha/client_modules.zip",
-                      "sha256":  "4e42c421bb79f6e7b3233817ced01ce44ed396c8eae6e89d186c426e8d75c1da",
-                      "size":  52697792,
+                      "sha256":  "7b210d2ce266ec2b570984496c85cc4c617ddd10cdc42aea53501fbdaed95d79",
+                      "size":  52697942,
                       "extract":  true,
                       "target":  ""
                   },
