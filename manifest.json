@@ -1,12 +1,12 @@
 ﻿{
-    "version":  "1.0.3-alpha",
+    "version":  "1.0.4-alpha",
     "executable":  "LORA.exe",
-    "notes":  "Correcao do minimapa completo no launcher.",
+    "notes":  "Atualizacao do executavel LORA.exe (remocao de slow dos pisos).",
     "files":  [
                   {
                       "name":  "LORA.exe",
                       "url":  "https://github.com/saulosantana68-ctrl/LORA-Launcher/releases/download/v1.0.0-alpha/LORA.exe",
-                      "sha256":  "a87d247e7882b24e2074cc6402f90682dfcf3896804f79395231f3c5e45ca19c",
+                      "sha256":  "f0901a77fb4e06ea47fbb24d271fdf4f24abea2a3d092c66bdf7994c46a78bdf",
                       "size":  19475968,
                       "extract":  false,
                       "target":  "LORA.exe"
