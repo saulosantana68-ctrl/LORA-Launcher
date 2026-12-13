@@ -1,11 +1,11 @@
 ﻿{
-    "version":  "1.0.17-alpha",
+    "version":  "1.0.18-alpha",
     "executable":  "LORA.exe",
-    "notes":  "Correcao de uso da Herbalist Shears (53083) e Grass Sample (53084) no Tibia.dat.",
+    "notes":  "Atualizacao do mapa e sprites.",
     "files":  [
                   {
                       "name":  "LORA.exe",
-                      "url":  "https://github.com/saulosantana68-ctrl/LORA-Launcher/releases/download/v1.0.17-alpha/LORA.exe",
+                      "url":  "https://github.com/saulosantana68-ctrl/LORA-Launcher/releases/download/v1.0.18-alpha/LORA.exe",
                       "sha256":  "f0901a77fb4e06ea47fbb24d271fdf4f24abea2a3d092c66bdf7994c46a78bdf",
                       "size":  19475968,
                       "extract":  false,
@@ -13,24 +13,24 @@
                   },
                   {
                       "name":  "client_core.zip",
-                      "url":  "https://github.com/saulosantana68-ctrl/LORA-Launcher/releases/download/v1.0.17-alpha/client_core.zip",
-                      "sha256":  "294e69114af9514fcc75a83ab875c4eabbec01f326cc1b8d11d9f7a4d2e4d5b7",
+                      "url":  "https://github.com/saulosantana68-ctrl/LORA-Launcher/releases/download/v1.0.18-alpha/client_core.zip",
+                      "sha256":  "ae8d9f6ee4bb34b942bbadfd2f85dc9e21ca19062d4d2b28d3d5510ab82387dd",
                       "size":  123440,
                       "extract":  true,
                       "target":  ""
                   },
                   {
                       "name":  "client_modules.zip",
-                      "url":  "https://github.com/saulosantana68-ctrl/LORA-Launcher/releases/download/v1.0.17-alpha/client_modules.zip",
-                      "sha256":  "cd061fb028e165433fc38d0d3c955b079ff2f97f8e7da117a38f3faf14c426c6",
+                      "url":  "https://github.com/saulosantana68-ctrl/LORA-Launcher/releases/download/v1.0.18-alpha/client_modules.zip",
+                      "sha256":  "f3fd1188247de9af749eee9ab7b881f1e31126d3b2e5ae37fae7488681d83f1e",
                       "size":  52936089,
                       "extract":  true,
                       "target":  ""
                   },
                   {
                       "name":  "client_data.zip",
-                      "url":  "https://github.com/saulosantana68-ctrl/LORA-Launcher/releases/download/v1.0.17-alpha/client_data.zip",
-                      "sha256":  "15b0c01f7744c6e0caf15498f3c47292812aa0ab3a4f4a444a22edf13591adad",
+                      "url":  "https://github.com/saulosantana68-ctrl/LORA-Launcher/releases/download/v1.0.18-alpha/client_data.zip",
+                      "sha256":  "f2ac4a4e347b7471ca28672e8e1e6fb58e616deb40090521ca407f881d3d0826",
                       "size":  656902907,
                       "extract":  true,
                       "target":  ""
