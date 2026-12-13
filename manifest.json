@@ -1,7 +1,7 @@
 ﻿{
-    "version":  "1.0.9-alpha",
+    "version":  "1.0.10-alpha",
     "executable":  "LORA.exe",
-    "notes":  "Correcao do opcode da HUD de status (145) para carregar toda a interface.",
+    "notes":  "Novas capas das Adventures (Garran Lv30, Rana Lv50 e Frost King Lv80 em breve).",
     "files":  [
                   {
                       "name":  "LORA.exe",
@@ -22,8 +22,8 @@
                   {
                       "name":  "client_modules.zip",
                       "url":  "https://github.com/saulosantana68-ctrl/LORA-Launcher/releases/download/v1.0.0-alpha/client_modules.zip",
-                      "sha256":  "c90e086030e7af483b7e2e9dbc80db1d9452bf5757f3aa639e25dbc3619480ca",
-                      "size":  52697942,
+                      "sha256":  "2969bbee2c91d0df6dda35c54b99ffdabe74397f106021eb67c21fc93580bfa4",
+                      "size":  52717036,
                       "extract":  true,
                       "target":  ""
                   },
