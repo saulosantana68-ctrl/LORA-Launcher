@@ -1,7 +1,7 @@
 ﻿{
-    "version":  "1.0.8-alpha",
+    "version":  "1.0.9-alpha",
     "executable":  "LORA.exe",
-    "notes":  "Correcao definitiva da exibicao da HUD ao logar.",
+    "notes":  "Correcao do opcode da HUD de status (145) para carregar toda a interface.",
     "files":  [
                   {
                       "name":  "LORA.exe",
@@ -22,7 +22,7 @@
                   {
                       "name":  "client_modules.zip",
                       "url":  "https://github.com/saulosantana68-ctrl/LORA-Launcher/releases/download/v1.0.0-alpha/client_modules.zip",
-                      "sha256":  "7b210d2ce266ec2b570984496c85cc4c617ddd10cdc42aea53501fbdaed95d79",
+                      "sha256":  "c90e086030e7af483b7e2e9dbc80db1d9452bf5757f3aa639e25dbc3619480ca",
                       "size":  52697942,
                       "extract":  true,
                       "target":  ""
