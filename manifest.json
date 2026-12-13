@@ -1,0 +1,40 @@
+﻿{
+    "version":  "1.0.0-alpha",
+    "executable":  "LORA.exe",
+    "notes":  "Primeira versao protegida com Launcher.",
+    "files":  [
+                  {
+                      "name":  "LORA.exe",
+                      "url":  "https://github.com/saulosantana68-ctrl/LORA-Launcher/releases/download/v1.0.0-alpha/LORA.exe",
+                      "sha256":  "4e4613f2d42706b5d1118db0a89238b54fda9ed98ded0175374e2305cccf80fc",
+                      "size":  19475968,
+                      "extract":  false,
+                      "target":  "LORA.exe"
+                  },
+                  {
+                      "name":  "client_core.zip",
+                      "url":  "https://github.com/saulosantana68-ctrl/LORA-Launcher/releases/download/v1.0.0-alpha/client_core.zip",
+                      "sha256":  "aa3852cc3d847cec1cf1514226b9fc16c4561ecf49c23910217e35f476511633",
+                      "size":  123440,
+                      "extract":  true,
+                      "target":  ""
+                  },
+                  {
+                      "name":  "client_modules.zip",
+                      "url":  "https://github.com/saulosantana68-ctrl/LORA-Launcher/releases/download/v1.0.0-alpha/client_modules.zip",
+                      "sha256":  "f6fa916f66072e5bcdedf13af4a1cc68b94d4dd5b0c7f517152347a4f0eadbf0",
+                      "size":  53200680,
+                      "extract":  true,
+                      "target":  ""
+                  },
+                  {
+                      "name":  "client_data.zip",
+                      "url":  "https://github.com/saulosantana68-ctrl/LORA-Launcher/releases/download/v1.0.0-alpha/client_data.zip",
+                      "sha256":  "0cdf4a7812929a62a9635f949a0977e0cbf5e087e87a4d788eec157c10fa91a3",
+                      "size":  664756268,
+                      "extract":  true,
+                      "target":  ""
+                  }
+              ]
+}
+
