@@ -1,11 +1,11 @@
 ﻿{
-    "version":  "1.0.12-alpha",
+    "version":  "1.0.13-alpha",
     "executable":  "LORA.exe",
-    "notes":  "Correcao da HUD e URLs versionadas por release.",
+    "notes":  "Novas artes de Garran e Frost King e niveis nos botoes (30/60/90 e 80/120/150).",
     "files":  [
                   {
                       "name":  "LORA.exe",
-                      "url":  "https://github.com/saulosantana68-ctrl/LORA-Launcher/releases/download/v1.0.12-alpha/LORA.exe",
+                      "url":  "https://github.com/saulosantana68-ctrl/LORA-Launcher/releases/download/v1.0.13-alpha/LORA.exe",
                       "sha256":  "f0901a77fb4e06ea47fbb24d271fdf4f24abea2a3d092c66bdf7994c46a78bdf",
                       "size":  19475968,
                       "extract":  false,
@@ -13,24 +13,24 @@
                   },
                   {
                       "name":  "client_core.zip",
-                      "url":  "https://github.com/saulosantana68-ctrl/LORA-Launcher/releases/download/v1.0.12-alpha/client_core.zip",
-                      "sha256":  "b0842e1d379f88b0f3c9d75c75711aad5c2d23305d82a80e0f8323c5fa4a1aca",
+                      "url":  "https://github.com/saulosantana68-ctrl/LORA-Launcher/releases/download/v1.0.13-alpha/client_core.zip",
+                      "sha256":  "03518a40229404e8f3911f2ca795b99cba30181b1547f39bba18772996d164d0",
                       "size":  123440,
                       "extract":  true,
                       "target":  ""
                   },
                   {
                       "name":  "client_modules.zip",
-                      "url":  "https://github.com/saulosantana68-ctrl/LORA-Launcher/releases/download/v1.0.12-alpha/client_modules.zip",
-                      "sha256":  "1f3e5de0f9bdd2cc6ff75d5ae3ae2272607a602c7fb12866f04943d228267f01",
-                      "size":  52717087,
+                      "url":  "https://github.com/saulosantana68-ctrl/LORA-Launcher/releases/download/v1.0.13-alpha/client_modules.zip",
+                      "sha256":  "9c1a886f442d2e779be6545c50c7a81139f00a658eb6dcc4751ddef6b1070459",
+                      "size":  55872173,
                       "extract":  true,
                       "target":  ""
                   },
                   {
                       "name":  "client_data.zip",
-                      "url":  "https://github.com/saulosantana68-ctrl/LORA-Launcher/releases/download/v1.0.12-alpha/client_data.zip",
-                      "sha256":  "101d68f0b79c3861c003c0ff0e579eecb68a4891a75f9a7cb134873ff73d501b",
+                      "url":  "https://github.com/saulosantana68-ctrl/LORA-Launcher/releases/download/v1.0.13-alpha/client_data.zip",
+                      "sha256":  "87ef48b655bb2cdfe7b1b6149912055c4a4cc61617f611c49946f56395605df5",
                       "size":  656898941,
                       "extract":  true,
                       "target":  ""
