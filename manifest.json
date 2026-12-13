@@ -1,7 +1,7 @@
 ﻿{
-    "version":  "1.0.1-alpha",
+    "version":  "1.0.2-alpha",
     "executable":  "LORA.exe",
-    "notes":  "Primeira versao protegida com Launcher.",
+    "notes":  "Atualizacao: icones de status na HUD, minimapa sempre atualizado ao entrar e correcoes de gameplay.",
     "files":  [
                   {
                       "name":  "LORA.exe",
@@ -14,7 +14,7 @@
                   {
                       "name":  "client_core.zip",
                       "url":  "https://github.com/saulosantana68-ctrl/LORA-Launcher/releases/download/v1.0.0-alpha/client_core.zip",
-                      "sha256":  "aa3852cc3d847cec1cf1514226b9fc16c4561ecf49c23910217e35f476511633",
+                      "sha256":  "626169aa59c3971b0aafaa810700c4f5d663a5cf6aee4ae61e03a642f822abad",
                       "size":  123440,
                       "extract":  true,
                       "target":  ""
@@ -22,16 +22,16 @@
                   {
                       "name":  "client_modules.zip",
                       "url":  "https://github.com/saulosantana68-ctrl/LORA-Launcher/releases/download/v1.0.0-alpha/client_modules.zip",
-                      "sha256":  "47cbbceb7b1b72289a7f6df4a9b676a15e2f288a0e985c7affa24ddee4dc1c06",
-                      "size":  54488303,
+                      "sha256":  "9e58b78817f1171ebb495c89c68e63f9a7f3389b10b82989111cb2bab15fa758",
+                      "size":  54482215,
                       "extract":  true,
                       "target":  ""
                   },
                   {
                       "name":  "client_data.zip",
                       "url":  "https://github.com/saulosantana68-ctrl/LORA-Launcher/releases/download/v1.0.0-alpha/client_data.zip",
-                      "sha256":  "0cdf4a7812929a62a9635f949a0977e0cbf5e087e87a4d788eec157c10fa91a3",
-                      "size":  664756268,
+                      "sha256":  "610b03c23438571c5f45decef6bdb4e0e3c9680a1c3c9ea5fc839bd14c83ec26",
+                      "size":  664744944,
                       "extract":  true,
                       "target":  ""
                   }
