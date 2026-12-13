@@ -1,7 +1,7 @@
 ﻿{
-    "version":  "1.0.6-alpha",
+    "version":  "1.0.7-alpha",
     "executable":  "LORA.exe",
-    "notes":  "Novos 9 icones de status 12x12 acima da barra de skills.",
+    "notes":  "Garantia de exibicao da HUD superior/inferior ao logar.",
     "files":  [
                   {
                       "name":  "LORA.exe",
@@ -22,8 +22,8 @@
                   {
                       "name":  "client_modules.zip",
                       "url":  "https://github.com/saulosantana68-ctrl/LORA-Launcher/releases/download/v1.0.0-alpha/client_modules.zip",
-                      "sha256":  "c1d6885272d995bbbbe6c1efc1cc15e4c9c02964afe4c124aba0b841a8d14f7a",
-                      "size":  52707026,
+                      "sha256":  "4e42c421bb79f6e7b3233817ced01ce44ed396c8eae6e89d186c426e8d75c1da",
+                      "size":  52697792,
                       "extract":  true,
                       "target":  ""
                   },
