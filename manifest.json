@@ -1,11 +1,11 @@
 ﻿{
-    "version":  "1.0.18-alpha",
+    "version":  "1.0.19-alpha",
     "executable":  "LORA.exe",
-    "notes":  "Atualizacao do mapa e sprites.",
+    "notes":  "Nova sprite (outfit 950) do Buffalo Yak e Angry Buffalo Yak.",
     "files":  [
                   {
                       "name":  "LORA.exe",
-                      "url":  "https://github.com/saulosantana68-ctrl/LORA-Launcher/releases/download/v1.0.18-alpha/LORA.exe",
+                      "url":  "https://github.com/saulosantana68-ctrl/LORA-Launcher/releases/download/v1.0.19-alpha/LORA.exe",
                       "sha256":  "f0901a77fb4e06ea47fbb24d271fdf4f24abea2a3d092c66bdf7994c46a78bdf",
                       "size":  19475968,
                       "extract":  false,
@@ -13,25 +13,25 @@
                   },
                   {
                       "name":  "client_core.zip",
-                      "url":  "https://github.com/saulosantana68-ctrl/LORA-Launcher/releases/download/v1.0.18-alpha/client_core.zip",
-                      "sha256":  "ae8d9f6ee4bb34b942bbadfd2f85dc9e21ca19062d4d2b28d3d5510ab82387dd",
+                      "url":  "https://github.com/saulosantana68-ctrl/LORA-Launcher/releases/download/v1.0.19-alpha/client_core.zip",
+                      "sha256":  "7bd82ea413389492c9e8d3ac97dc471bc74cdfb90012dd14cd710dc13b144fb5",
                       "size":  123440,
                       "extract":  true,
                       "target":  ""
                   },
                   {
                       "name":  "client_modules.zip",
-                      "url":  "https://github.com/saulosantana68-ctrl/LORA-Launcher/releases/download/v1.0.18-alpha/client_modules.zip",
-                      "sha256":  "f3fd1188247de9af749eee9ab7b881f1e31126d3b2e5ae37fae7488681d83f1e",
+                      "url":  "https://github.com/saulosantana68-ctrl/LORA-Launcher/releases/download/v1.0.19-alpha/client_modules.zip",
+                      "sha256":  "96f8ad2f54da6b470afda730e595f8c7f26deb09ce77cd60f2e6f208487a33ec",
                       "size":  52936089,
                       "extract":  true,
                       "target":  ""
                   },
                   {
                       "name":  "client_data.zip",
-                      "url":  "https://github.com/saulosantana68-ctrl/LORA-Launcher/releases/download/v1.0.18-alpha/client_data.zip",
-                      "sha256":  "f2ac4a4e347b7471ca28672e8e1e6fb58e616deb40090521ca407f881d3d0826",
-                      "size":  656902907,
+                      "url":  "https://github.com/saulosantana68-ctrl/LORA-Launcher/releases/download/v1.0.19-alpha/client_data.zip",
+                      "sha256":  "22ee0d60f79f98d0915ad912d4f59003045e170582fd9ab2a3772ced2e562cbc",
+                      "size":  657209721,
                       "extract":  true,
                       "target":  ""
                   }
