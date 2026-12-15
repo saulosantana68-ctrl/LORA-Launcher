@@ -1,11 +1,11 @@
 ﻿{
-    "version":  "1.0.20-alpha",
+    "version":  "1.0.21-alpha",
     "executable":  "LORA.exe",
-    "notes":  "Atualizacao de Tibia.dat e Tibia.spr.",
+    "notes":  "Atualizacao Forger Rank E (Novice), Simple Bronze Statue Draft e Tibia.dat/Tibia.spr.",
     "files":  [
                   {
                       "name":  "LORA.exe",
-                      "url":  "https://github.com/saulosantana68-ctrl/LORA-Launcher/releases/download/v1.0.20-alpha/LORA.exe",
+                      "url":  "https://github.com/saulosantana68-ctrl/LORA-Launcher/releases/download/v1.0.21-alpha/LORA.exe",
                       "sha256":  "f0901a77fb4e06ea47fbb24d271fdf4f24abea2a3d092c66bdf7994c46a78bdf",
                       "size":  19475968,
                       "extract":  false,
@@ -13,25 +13,25 @@
                   },
                   {
                       "name":  "client_core.zip",
-                      "url":  "https://github.com/saulosantana68-ctrl/LORA-Launcher/releases/download/v1.0.20-alpha/client_core.zip",
-                      "sha256":  "ab0f7dfcc701b8a0e632472ca2bf482aa777596984ad887c9ee818e9f02bb89e",
+                      "url":  "https://github.com/saulosantana68-ctrl/LORA-Launcher/releases/download/v1.0.21-alpha/client_core.zip",
+                      "sha256":  "7dda9926d0bb7ac8712b0ac1763e55b7eee11c635deb50049670558c3be9d3d2",
                       "size":  123440,
                       "extract":  true,
                       "target":  ""
                   },
                   {
                       "name":  "client_modules.zip",
-                      "url":  "https://github.com/saulosantana68-ctrl/LORA-Launcher/releases/download/v1.0.20-alpha/client_modules.zip",
-                      "sha256":  "c5329457ef04d93edeecadcbe4851742205901de09b571eeef9c97358193b6ef",
-                      "size":  52936089,
+                      "url":  "https://github.com/saulosantana68-ctrl/LORA-Launcher/releases/download/v1.0.21-alpha/client_modules.zip",
+                      "sha256":  "853c72e2994249667a35a5c71a164b3774c3670da12c10b9b4a7eeb3b6947ee3",
+                      "size":  52936087,
                       "extract":  true,
                       "target":  ""
                   },
                   {
                       "name":  "client_data.zip",
-                      "url":  "https://github.com/saulosantana68-ctrl/LORA-Launcher/releases/download/v1.0.20-alpha/client_data.zip",
-                      "sha256":  "f18f94952f48646abb5c702d641ced3f519f2e3efafd8b5899602df126003306",
-                      "size":  659663154,
+                      "url":  "https://github.com/saulosantana68-ctrl/LORA-Launcher/releases/download/v1.0.21-alpha/client_data.zip",
+                      "sha256":  "3a8460b1cc38cdd25fe12c442b2456aa99a586182fe088c9c42e15e50ecbc68b",
+                      "size":  659668870,
                       "extract":  true,
                       "target":  ""
                   }
