@@ -1,7 +1,7 @@
 ﻿{
     "version":  "1.0.21-alpha",
     "executable":  "LORA.exe",
-    "notes":  "Atualizacao Forger Rank E (Novice), Simple Bronze Statue Draft e Tibia.dat/Tibia.spr.",
+    "notes":  "Atualizacao do mapa LORAMAP.otbm.",
     "files":  [
                   {
                       "name":  "LORA.exe",
@@ -14,7 +14,7 @@
                   {
                       "name":  "client_core.zip",
                       "url":  "https://github.com/saulosantana68-ctrl/LORA-Launcher/releases/download/v1.0.21-alpha/client_core.zip",
-                      "sha256":  "7dda9926d0bb7ac8712b0ac1763e55b7eee11c635deb50049670558c3be9d3d2",
+                      "sha256":  "0ebc3098def94096541561ca3518bbb7ed60b8ce7f53be589d8b4e9f4a4aedd4",
                       "size":  123440,
                       "extract":  true,
                       "target":  ""
@@ -22,16 +22,16 @@
                   {
                       "name":  "client_modules.zip",
                       "url":  "https://github.com/saulosantana68-ctrl/LORA-Launcher/releases/download/v1.0.21-alpha/client_modules.zip",
-                      "sha256":  "853c72e2994249667a35a5c71a164b3774c3670da12c10b9b4a7eeb3b6947ee3",
-                      "size":  52936087,
+                      "sha256":  "2d8e290cff4f2c76164af42e41f1aecbe6c1c5a2a88743cdefadcbb34ac65df2",
+                      "size":  52936547,
                       "extract":  true,
                       "target":  ""
                   },
                   {
                       "name":  "client_data.zip",
                       "url":  "https://github.com/saulosantana68-ctrl/LORA-Launcher/releases/download/v1.0.21-alpha/client_data.zip",
-                      "sha256":  "3a8460b1cc38cdd25fe12c442b2456aa99a586182fe088c9c42e15e50ecbc68b",
-                      "size":  659668870,
+                      "sha256":  "7e832eaabea3fc00d720911f5eb52e660ec8f5ca42e471f9e9567cd43d9d009c",
+                      "size":  659668843,
                       "extract":  true,
                       "target":  ""
                   }
