@@ -1,11 +1,11 @@
 ﻿{
-    "version":  "1.0.21-alpha",
+    "version":  "1.0.22-alpha",
     "executable":  "LORA.exe",
-    "notes":  "Atualizacao do mapa LORAMAP.otbm.",
+    "notes":  "P0: Correcoes de UI/fontes/hotkey no OTClient e remocao do game_bot.",
     "files":  [
                   {
                       "name":  "LORA.exe",
-                      "url":  "https://github.com/saulosantana68-ctrl/LORA-Launcher/releases/download/v1.0.21-alpha/LORA.exe",
+                      "url":  "https://github.com/saulosantana68-ctrl/LORA-Launcher/releases/download/v1.0.22-alpha/LORA.exe",
                       "sha256":  "f0901a77fb4e06ea47fbb24d271fdf4f24abea2a3d092c66bdf7994c46a78bdf",
                       "size":  19475968,
                       "extract":  false,
@@ -13,24 +13,24 @@
                   },
                   {
                       "name":  "client_core.zip",
-                      "url":  "https://github.com/saulosantana68-ctrl/LORA-Launcher/releases/download/v1.0.21-alpha/client_core.zip",
-                      "sha256":  "0ebc3098def94096541561ca3518bbb7ed60b8ce7f53be589d8b4e9f4a4aedd4",
+                      "url":  "https://github.com/saulosantana68-ctrl/LORA-Launcher/releases/download/v1.0.22-alpha/client_core.zip",
+                      "sha256":  "16ac50555478ac0fe0abfadc7036c02e31359f9132ca4c9767b72a96174849aa",
                       "size":  123440,
                       "extract":  true,
                       "target":  ""
                   },
                   {
                       "name":  "client_modules.zip",
-                      "url":  "https://github.com/saulosantana68-ctrl/LORA-Launcher/releases/download/v1.0.21-alpha/client_modules.zip",
-                      "sha256":  "2d8e290cff4f2c76164af42e41f1aecbe6c1c5a2a88743cdefadcbb34ac65df2",
-                      "size":  52936547,
+                      "url":  "https://github.com/saulosantana68-ctrl/LORA-Launcher/releases/download/v1.0.22-alpha/client_modules.zip",
+                      "sha256":  "686359fc99905db4b6a404c7322c4582ce6fcfdeb550a277b1cd209552071915",
+                      "size":  51710669,
                       "extract":  true,
                       "target":  ""
                   },
                   {
                       "name":  "client_data.zip",
-                      "url":  "https://github.com/saulosantana68-ctrl/LORA-Launcher/releases/download/v1.0.21-alpha/client_data.zip",
-                      "sha256":  "7e832eaabea3fc00d720911f5eb52e660ec8f5ca42e471f9e9567cd43d9d009c",
+                      "url":  "https://github.com/saulosantana68-ctrl/LORA-Launcher/releases/download/v1.0.22-alpha/client_data.zip",
+                      "sha256":  "699ee28acc803de04f7e59dd93a866efcc7d7a04c084914c1081e76fdd02d275",
                       "size":  659668843,
                       "extract":  true,
                       "target":  ""
