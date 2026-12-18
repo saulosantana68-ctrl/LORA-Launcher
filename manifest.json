@@ -1,11 +1,11 @@
 ﻿{
-    "version":  "1.0.25-alpha",
+    "version":  "1.0.26-alpha",
     "executable":  "LORA.exe",
-    "notes":  "Atualizacao de Tibia.dat e Tibia.spr com novas outfits.",
+    "notes":  "Pack completo de 500 skills (Effects 449-1535) no Tibia.dat e Tibia.spr.",
     "files":  [
                   {
                       "name":  "LORA.exe",
-                      "url":  "https://github.com/saulosantana68-ctrl/LORA-Launcher/releases/download/v1.0.25-alpha/LORA.exe",
+                      "url":  "https://github.com/saulosantana68-ctrl/LORA-Launcher/releases/download/v1.0.26-alpha/LORA.exe",
                       "sha256":  "f0901a77fb4e06ea47fbb24d271fdf4f24abea2a3d092c66bdf7994c46a78bdf",
                       "size":  19475968,
                       "extract":  false,
@@ -13,25 +13,25 @@
                   },
                   {
                       "name":  "client_core.zip",
-                      "url":  "https://github.com/saulosantana68-ctrl/LORA-Launcher/releases/download/v1.0.25-alpha/client_core.zip",
-                      "sha256":  "0545f3e0451aae7eb69f922c1ebbc68f13946368c4f5d784a3b5530b13a35ae3",
+                      "url":  "https://github.com/saulosantana68-ctrl/LORA-Launcher/releases/download/v1.0.26-alpha/client_core.zip",
+                      "sha256":  "5b74871ae636ba4349ab35bd7c70b05c7a452cf3a6f7bb6bfc100dbf12cb90a0",
                       "size":  123440,
                       "extract":  true,
                       "target":  ""
                   },
                   {
                       "name":  "client_modules.zip",
-                      "url":  "https://github.com/saulosantana68-ctrl/LORA-Launcher/releases/download/v1.0.25-alpha/client_modules.zip",
-                      "sha256":  "9de11f65a022962d73cfe51619e3a31d6d4d00db960e49cd0fadf54aec88660f",
+                      "url":  "https://github.com/saulosantana68-ctrl/LORA-Launcher/releases/download/v1.0.26-alpha/client_modules.zip",
+                      "sha256":  "897e686bea9fe125ea5b25c3d0e89307c651f8bebe1b079c58b219c270ee19fa",
                       "size":  51710667,
                       "extract":  true,
                       "target":  ""
                   },
                   {
                       "name":  "client_data.zip",
-                      "url":  "https://github.com/saulosantana68-ctrl/LORA-Launcher/releases/download/v1.0.25-alpha/client_data.zip",
-                      "sha256":  "173f5d5ada3d93e5c022fa87422bb7090dc0aafb004772388fb33cf983e01219",
-                      "size":  662777215,
+                      "url":  "https://github.com/saulosantana68-ctrl/LORA-Launcher/releases/download/v1.0.26-alpha/client_data.zip",
+                      "sha256":  "100ecda3ef634604b3b6e5de125370941bf1c83cc8c163f14049d9be3bba05cf",
+                      "size":  946525547,
                       "extract":  true,
                       "target":  ""
                   }
