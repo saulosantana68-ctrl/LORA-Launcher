@@ -1,11 +1,11 @@
 ﻿{
-    "version":  "1.0.23-alpha",
+    "version":  "1.0.24-alpha",
     "executable":  "LORA.exe",
-    "notes":  "Correcao da segunda ativacao do Carcere Glacial (m8).",
+    "notes":  "Novos efeitos (Tibia.dat/Tibia.spr) para M3 Onda Repulsora.",
     "files":  [
                   {
                       "name":  "LORA.exe",
-                      "url":  "https://github.com/saulosantana68-ctrl/LORA-Launcher/releases/download/v1.0.23-alpha/LORA.exe",
+                      "url":  "https://github.com/saulosantana68-ctrl/LORA-Launcher/releases/download/v1.0.24-alpha/LORA.exe",
                       "sha256":  "f0901a77fb4e06ea47fbb24d271fdf4f24abea2a3d092c66bdf7994c46a78bdf",
                       "size":  19475968,
                       "extract":  false,
@@ -13,25 +13,25 @@
                   },
                   {
                       "name":  "client_core.zip",
-                      "url":  "https://github.com/saulosantana68-ctrl/LORA-Launcher/releases/download/v1.0.23-alpha/client_core.zip",
-                      "sha256":  "bb1123be44647c224d15938314625ee4316c9edb8e6039754df710e0b564ec01",
+                      "url":  "https://github.com/saulosantana68-ctrl/LORA-Launcher/releases/download/v1.0.24-alpha/client_core.zip",
+                      "sha256":  "cbe6f0017670f99a07abf2f6e2711425268e232b8bf5f4fdcc55934b15324edf",
                       "size":  123440,
                       "extract":  true,
                       "target":  ""
                   },
                   {
                       "name":  "client_modules.zip",
-                      "url":  "https://github.com/saulosantana68-ctrl/LORA-Launcher/releases/download/v1.0.23-alpha/client_modules.zip",
-                      "sha256":  "ab7943bba5163c9aa21fab1291336ab74b09118d1efb7164ec8ba5b0de6bb60e",
+                      "url":  "https://github.com/saulosantana68-ctrl/LORA-Launcher/releases/download/v1.0.24-alpha/client_modules.zip",
+                      "sha256":  "bdbabc11dd611e1644c551ccebc12f94f1fb7c6a70a7d0fc95843f7f8eccff7c",
                       "size":  51710667,
                       "extract":  true,
                       "target":  ""
                   },
                   {
                       "name":  "client_data.zip",
-                      "url":  "https://github.com/saulosantana68-ctrl/LORA-Launcher/releases/download/v1.0.23-alpha/client_data.zip",
-                      "sha256":  "18515c78468a359fc04f74ca576b744e9487aff2085cac0cd038aefc9d005fa9",
-                      "size":  659668843,
+                      "url":  "https://github.com/saulosantana68-ctrl/LORA-Launcher/releases/download/v1.0.24-alpha/client_data.zip",
+                      "sha256":  "211dc38b47d091e1ae6cc6d20504667ca221529cc77ccf4978d60a27faba062c",
+                      "size":  662610482,
                       "extract":  true,
                       "target":  ""
                   }
