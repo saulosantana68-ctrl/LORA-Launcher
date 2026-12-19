@@ -1,11 +1,11 @@
 ﻿{
-    "version":  "1.0.29-alpha",
+    "version":  "1.0.30-alpha",
     "executable":  "LORA.exe",
-    "notes":  "Correcao de sincronia OTB/DAT (FLAG_ANIMATION, Ground, TopOrder, BlockSolid) e statsbar.lua.",
+    "notes":  "Sincronizacao completa de pisos, paredes, telhados e portas no Tibia.dat.",
     "files":  [
                   {
                       "name":  "LORA.exe",
-                      "url":  "https://github.com/saulosantana68-ctrl/LORA-Launcher/releases/download/v1.0.29-alpha/LORA.exe",
+                      "url":  "https://github.com/saulosantana68-ctrl/LORA-Launcher/releases/download/v1.0.30-alpha/LORA.exe",
                       "sha256":  "f0901a77fb4e06ea47fbb24d271fdf4f24abea2a3d092c66bdf7994c46a78bdf",
                       "size":  19475968,
                       "extract":  false,
@@ -13,25 +13,25 @@
                   },
                   {
                       "name":  "client_core.zip",
-                      "url":  "https://github.com/saulosantana68-ctrl/LORA-Launcher/releases/download/v1.0.29-alpha/client_core.zip",
-                      "sha256":  "c86ef64605ec0a37ecea64fe1bee13da140c8e4f359197d0577d96cb1082a7fb",
+                      "url":  "https://github.com/saulosantana68-ctrl/LORA-Launcher/releases/download/v1.0.30-alpha/client_core.zip",
+                      "sha256":  "9a9f95d09fbd761ef07b171fd8f25c32fe223a237a30bb634b524c0dda8fb646",
                       "size":  123440,
                       "extract":  true,
                       "target":  ""
                   },
                   {
                       "name":  "client_modules.zip",
-                      "url":  "https://github.com/saulosantana68-ctrl/LORA-Launcher/releases/download/v1.0.29-alpha/client_modules.zip",
-                      "sha256":  "46826df9d363197b2ddf0c430ba9d3e2265bab4479f2b752089eda17008034ec",
+                      "url":  "https://github.com/saulosantana68-ctrl/LORA-Launcher/releases/download/v1.0.30-alpha/client_modules.zip",
+                      "sha256":  "720a4447b177a35319e4f2deaabd3f2ada55b97366c3e037daf167f1db9ad65f",
                       "size":  51711690,
                       "extract":  true,
                       "target":  ""
                   },
                   {
                       "name":  "client_data.zip",
-                      "url":  "https://github.com/saulosantana68-ctrl/LORA-Launcher/releases/download/v1.0.29-alpha/client_data.zip",
-                      "sha256":  "bd0e1f09b24e959c7b730c57f5493f92a4196a880b8a79cf74a9169d0f02849c",
-                      "size":  1084739955,
+                      "url":  "https://github.com/saulosantana68-ctrl/LORA-Launcher/releases/download/v1.0.30-alpha/client_data.zip",
+                      "sha256":  "3da440a0e8d5d2cb4f7824cef5ae455eadf62c85ea51c7c02d99a545ec9b062e",
+                      "size":  1084741550,
                       "extract":  true,
                       "target":  ""
                   }
